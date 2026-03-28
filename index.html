@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            line-height: 1.6;
+            background: #f4f4f4;
+            color: #333;
+        }
+
+        header {
+            background: #111;
+            color: #fff;
+            padding: 20px 0;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+        }
+
+        nav {
+            margin-top: 10px;
+        }
+
+        nav a {
+            color: #fff;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #00adb5;
+        }
+
+        section {
+            padding: 40px;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 60px 20px;
+            background: #00adb5;
+            color: #fff;
+        }
+
+        .hero h2 {
+            font-size: 2.5rem;
+        }
+
+        .hero p {
+            margin-top: 10px;
+            font-size: 1.2rem;
+        }
+
+        .about, .skills, .projects, .contact {
+            background: #fff;
+            margin-top: 20px;
+            border-radius: 10px;
+            padding: 30px;
+        }
+
+        h2 {
+            margin-bottom: 20px;
+            color: #00adb5;
+        }
+
+        .skills ul {
+            display: flex;
+            flex-wrap: wrap;
+            list-style: none;
+        }
+
+        .skills li {
+            background: #00adb5;
+            color: #fff;
+            padding: 10px 15px;
+            margin: 5px;
+            border-radius: 20px;
+        }
+
+        .projects .card {
+            background: #f9f9f9;
+            padding: 20px;
+            margin: 10px 0;
+            border-left: 5px solid #00adb5;
+        }
+
+        .contact form {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .contact input, .contact textarea {
+            padding: 10px;
+            margin: 10px 0;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        .contact button {
+            padding: 10px;
+            background: #00adb5;
+            color: #fff;
+            border: none;
+            cursor: pointer;
+        }
+
+        .contact button:hover {
+            background: #007b80;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #111;
+            color: #fff;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Pallavi Waghmode</h1>
+    <p>Web Developer | Designer | Creator</p>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h2>Hello, I'm Pallavi Waghmode 👋</h2>
+    <p>I build beautiful and functional websites.</p>
+</section>
+
+<section id="about" class="about">
+    <h2>About Me</h2>
+    <p>
+        I am a passionate web developer who loves creating modern and responsive websites.
+        I enjoy learning new technologies and improving my skills every day. My goal is to
+        build user-friendly and efficient applications that solve real-world problems.
+    </p>
+</section>
+
+<section id="skills" class="skills">
+    <h2>Skills</h2>
+    <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+        <li>Python</li>
+        <li>React</li>
+        <li>UI/UX Design</li>
+    </ul>
+</section>
+
+<section id="projects" class="projects">
+    <h2>Projects</h2>
+
+    <div class="card">
+        <h3>Portfolio Website</h3>
+        <p>A personal portfolio website to showcase my work and skills.</p>
+    </div>
+
+    <div class="card">
+        <h3>To-Do App</h3>
+        <p>A simple task manager application built using JavaScript.</p>
+    </div>
+
+    <div class="card">
+        <h3>Weather App</h3>
+        <p>A weather forecasting app using API integration.</p>
+    </div>
+
+</section>
+
+<section id="contact" class="contact">
+    <h2>Contact Me</h2>
+
+    <form>
+        <input type="text" placeholder="Pallavi Waghmode" required>
+        <input type="email" placeholder="pallavi@gmail.com" required>
+        <textarea rows="5" placeholder="I Am Web Developer"></textarea>
+        <button type="submit">Send Message</button>
+    </form>
+</section>
+
+<footer>
+    <p>© 2026 Pallavi Waghmode| All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
